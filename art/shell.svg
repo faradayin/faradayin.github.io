@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 222" width="380" height="222"><defs><radialGradient id="bg" cx="51%" cy="47%" r="68%"><stop stop-color="#14385c"/><stop offset="1" stop-color="#080d1e"/></radialGradient><linearGradient id="ink" x2="100%" y2="30%"><stop offset="0%" stop-color="#1658db"/><stop offset="50%" stop-color="#2ca6ed"/><stop offset="100%" stop-color="#a1fffa"/></linearGradient><linearGradient id="flip" ><stop offset="0%" stop-color="#133355"/><stop offset="50%" stop-color="#1b5388"/><stop offset="100%" stop-color="#5c8dc5"/></linearGradient></defs><rect width="380" height="222" fill="url(#bg)"/><g transform="translate(-73 111)" opacity="0.3">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(-39 111)" opacity="0.5">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(-5 111)" opacity="0.6">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(29 111)" opacity="0.8">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(63 111)" opacity="0.9">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(97 111)" opacity="1">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(131 111)" opacity="1">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(165 111)" opacity="1">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(199 111)" opacity="1">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(233 111)" opacity="0.9">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(267 111)" opacity="0.8">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(301 111)" opacity="0.6">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(335 111)" opacity="0.5">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g><g transform="translate(369 111)" opacity="0.3">
+      <path d="M0-106L85 0H60L-25-106Z" fill="url(#ink)"/>
+      <path d="M85 0L0 106H-25L60 0Z" fill="url(#flip)"/>
+    </g></svg>

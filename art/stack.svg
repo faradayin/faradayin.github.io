@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 222" width="380" height="222"><defs><radialGradient id="bg" cx="51%" cy="47%" r="68%"><stop stop-color="#162657"/><stop offset="1" stop-color="#080d1e"/></radialGradient><linearGradient id="ink" x2="100%" y2="30%"><stop offset="0%" stop-color="#245fe8"/><stop offset="33.3%" stop-color="#5adfff"/><stop offset="66.7%" stop-color="#90e8ff"/><stop offset="100%" stop-color="#7272ff"/></linearGradient><linearGradient id="surface" x2="24%" y2="100%"><stop offset="0%" stop-color="#122058"/><stop offset="50%" stop-color="#1d55bb"/><stop offset="100%" stop-color="#5348c5"/></linearGradient></defs><rect width="380" height="222" fill="url(#bg)"/><path d="M-400 0l481 222M64 0l-481 222M-348 0l481 222M116 0l-481 222M-296 0l481 222M168 0l-481 222M-244 0l481 222M220 0l-481 222M-192 0l481 222M272 0l-481 222M-140 0l481 222M324 0l-481 222M-88 0l481 222M376 0l-481 222M-36 0l481 222M428 0l-481 222M16 0l481 222M480 0l-481 222M68 0l481 222M532 0l-481 222M120 0l481 222M584 0l-481 222M172 0l481 222M636 0l-481 222M224 0l481 222M688 0l-481 222M276 0l481 222M740 0l-481 222M328 0l481 222M792 0l-481 222" fill="none" stroke="#7eaef0" stroke-width="0.6" opacity="0.24"/><g transform="translate(190 112)" opacity="0.48">
+       <path d="M-104 48L0 96l104-48v5L0 101-104 53Z" fill="url(#ink)"/>
+       <path d="M0 0 104 48 0 96 -104 48Z" fill="url(#surface)" stroke="url(#ink)" stroke-width="1.6"/>
+       <path d="M0 0l-104 48M0 0l104 48M13 6l-104 48M-13 6l104 48M26 12l-104 48M-26 12l104 48M39 18l-104 48M-39 18l104 48M52 24l-104 48M-52 24l104 48M65 30l-104 48M-65 30l104 48M78 36l-104 48M-78 36l104 48M91 42l-104 48M-91 42l104 48M104 48l-104 48M-104 48l104 48" fill="none" stroke="#96eaff" stroke-width="0.8" opacity="0.55"/>
+       </g><g transform="translate(190 88)" opacity="0.61">
+       <path d="M-104 48L0 96l104-48v5L0 101-104 53Z" fill="url(#ink)"/>
+       <path d="M0 0 104 48 0 96 -104 48Z" fill="url(#surface)" stroke="url(#ink)" stroke-width="1.6"/>
+       <path d="M0 0l-104 48M0 0l104 48M13 6l-104 48M-13 6l104 48M26 12l-104 48M-26 12l104 48M39 18l-104 48M-39 18l104 48M52 24l-104 48M-52 24l104 48M65 30l-104 48M-65 30l104 48M78 36l-104 48M-78 36l104 48M91 42l-104 48M-91 42l104 48M104 48l-104 48M-104 48l104 48" fill="none" stroke="#96eaff" stroke-width="0.8" opacity="0.55"/>
+       </g><g transform="translate(190 64)" opacity="0.74">
+       <path d="M-104 48L0 96l104-48v5L0 101-104 53Z" fill="url(#ink)"/>
+       <path d="M0 0 104 48 0 96 -104 48Z" fill="url(#surface)" stroke="url(#ink)" stroke-width="1.6"/>
+       <path d="M0 0l-104 48M0 0l104 48M13 6l-104 48M-13 6l104 48M26 12l-104 48M-26 12l104 48M39 18l-104 48M-39 18l104 48M52 24l-104 48M-52 24l104 48M65 30l-104 48M-65 30l104 48M78 36l-104 48M-78 36l104 48M91 42l-104 48M-91 42l104 48M104 48l-104 48M-104 48l104 48" fill="none" stroke="#96eaff" stroke-width="0.8" opacity="0.55"/>
+       </g><g transform="translate(190 40)" opacity="0.87">
+       <path d="M-104 48L0 96l104-48v5L0 101-104 53Z" fill="url(#ink)"/>
+       <path d="M0 0 104 48 0 96 -104 48Z" fill="url(#surface)" stroke="url(#ink)" stroke-width="1.6"/>
+       <path d="M0 0l-104 48M0 0l104 48M13 6l-104 48M-13 6l104 48M26 12l-104 48M-26 12l104 48M39 18l-104 48M-39 18l104 48M52 24l-104 48M-52 24l104 48M65 30l-104 48M-65 30l104 48M78 36l-104 48M-78 36l104 48M91 42l-104 48M-91 42l104 48M104 48l-104 48M-104 48l104 48" fill="none" stroke="#96eaff" stroke-width="0.8" opacity="0.55"/>
+       </g><g transform="translate(190 16)" opacity="1">
+       <path d="M-104 48L0 96l104-48v5L0 101-104 53Z" fill="url(#ink)"/>
+       <path d="M0 0 104 48 0 96 -104 48Z" fill="url(#surface)" stroke="url(#ink)" stroke-width="1.6"/>
+       <path d="M0 0l-104 48M0 0l104 48M13 6l-104 48M-13 6l104 48M26 12l-104 48M-26 12l104 48M39 18l-104 48M-39 18l104 48M52 24l-104 48M-52 24l104 48M65 30l-104 48M-65 30l104 48M78 36l-104 48M-78 36l104 48M91 42l-104 48M-91 42l104 48M104 48l-104 48M-104 48l104 48" fill="none" stroke="#96eaff" stroke-width="0.8" opacity="0.55"/>
+       </g></svg>
